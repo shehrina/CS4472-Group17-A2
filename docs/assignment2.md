@@ -152,7 +152,7 @@ flowchart TD
 
 ## Coverage (JaCoCo)
 Whole project (CI comment on PR #1): INSTRUCTION 4.88% (198/4058), BRANCH 8.79% (16/182), LINE 5.88% (62/1054). Low because the ATM/UI code is out of scope.
-With all three buckets (local `mvn -B test` + `jacoco:report`): INSTRUCTION 9.04% (364/4028), BRANCH 32.97% (60/182), LINE 10.63% (112/1054).
+With all three buckets (CI comment on PR #3): INSTRUCTION 8.97% (364/4058), BRANCH 32.97% (60/182), LINE 10.63% (112/1054).
 
 | Method | Line | Instruction | Branch |
 |---|---|---|---|
