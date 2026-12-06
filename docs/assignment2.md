@@ -65,6 +65,7 @@ TODO
 | Failing test(s) | Suspected fault (class, method, line) | Justification |
 |---|---|---|
 | — (withdrawal) | None | All withdrawal tests pass; no fault in `calculateWithdrawalFee`. |
+| D4 (`du4StudentSmallAmountLowBalance`) | `FeesCalculator.calculateDepositInterest`, line 50: `interestPercentage = 0.002` | For a student depositing ≤ $100 with balance ≤ $5,000 the spec says no fee, but line 50 sets 0.2%, so the test got 0.10 instead of 0.00. |
 
 ## Coverage (JaCoCo)
 Whole project (CI comment on PR #1): INSTRUCTION 4.88% (198/4058), BRANCH 8.79% (16/182), LINE 5.88% (62/1054). Low because the ATM/UI code is out of scope.
@@ -72,7 +73,7 @@ Whole project (CI comment on PR #1): INSTRUCTION 4.88% (198/4058), BRANCH 8.79% 
 | Method | Line | Instruction | Branch |
 |---|---|---|---|
 | `calculateWithdrawalFee` | 100% (11/11) | 100% (36/36) | 90% (9/10)* |
-| `calculateDepositInterest` | TODO | TODO | TODO |
+| `calculateDepositInterest` | 100% (17/17) | 100% (55/55) | 100% (14/14) |
 | `calculateTransferFee` | TODO | TODO | TODO |
 
 *The `dayOfWeek == SUNDAY` side of the weekend check is not needed for statement coverage of the slice.
