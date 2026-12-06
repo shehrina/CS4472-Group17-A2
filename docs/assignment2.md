@@ -43,4 +43,12 @@ TODO
 | — (withdrawal) | None | All withdrawal tests pass; no fault in `calculateWithdrawalFee`. |
 
 ## Coverage (JaCoCo)
-TODO: copy numbers from the PR comment.
+Whole project (CI comment on PR #1): INSTRUCTION 4.88% (198/4058), BRANCH 8.79% (16/182), LINE 5.88% (62/1054). Low because the ATM/UI code is out of scope.
+
+| Method | Line | Instruction | Branch |
+|---|---|---|---|
+| `calculateWithdrawalFee` | 100% (11/11) | 100% (36/36) | 90% (9/10)* |
+| `calculateDepositInterest` | TODO | TODO | TODO |
+| `calculateTransferFee` | TODO | TODO | TODO |
+
+*The `dayOfWeek == SUNDAY` side of the weekend check is not needed for statement coverage of the slice.
